@@ -1,0 +1,4 @@
+[
+  { "id": 1, "usuario": "Ana", "problema": "El ratón no funciona", "estado": "abierto" },
+  { "id": 2, "usuario": "Carlos", "problema": "Pantalla azul en Windows", "estado": "urgente" }
+]
